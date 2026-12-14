@@ -649,8 +649,8 @@ td .sub{display:block;font-size:.74rem;color:var(--muted);font-weight:500;margin
 /* En-tête transparent au-dessus du héros */
 .top{transition:background .35s,border-color .35s,backdrop-filter .35s}
 .top.over{background:transparent;border-color:transparent;backdrop-filter:none}
-.hero{margin-top:-72px}
-.hero .wrap.top-row{padding-top:calc(72px + clamp(3.5rem,8vw,6.5rem))}
+.hero{margin-top:-73px}
+.hero .wrap.top-row{padding-top:calc(73px + clamp(3.5rem,8vw,6.5rem))}
 .hero-photo img{animation:kb 14s ease-out both;transform-origin:65% 40%}
 @keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
 /* Apparition au défilement (état de repos visible) */
